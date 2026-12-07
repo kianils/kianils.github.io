@@ -1,0 +1,44 @@
+- company: "IBM"
+  role: "Data Engineer, Hybrid Cloud & Data Services"
+  location: "New York, NY"
+  dates: "2026 – Present"
+  summary: "Modernizing data infrastructure for a 3M+ member healthcare company."
+  points:
+    - "Modernizing and scaling pre-existing data infrastructure for a 3M+ member healthcare company, re-engineering legacy pipelines for reliability, performance and growth in a regulated environment."
+    - "Building Daybreak, an internal AI tool that pulls calendar, messaging and pipeline status into a single ranked daily brief, streamlining how engineers start their day."
+
+- company: "Apple"
+  role: "Data Engineering Intern"
+  location: "Cupertino, CA"
+  dates: "May – Aug 2025"
+  summary: "Production ETL in Spark and Airflow; drift detection and data-quality checks."
+  points:
+    - "Architected and shipped production ETL pipelines in Python, Spark and Airflow processing thousands of opt-in events per day into ML-ready datasets, with schema evolution across relational and non-relational sources; wrote analytical SQL in Snowflake against the data warehouse."
+    - "Built quantitative behavioral models (NumPy, Pandas, scikit-learn) on noisy, high-dimensional data in an Agile team, cutting insight turnaround time by 40% and surfacing interpretable signals for downstream decisions."
+    - "Designed evaluation, drift detection and statistical data-quality checks across multiple production data streams, hardening reliability for downstream ML systems and alerting on distributional shifts."
+
+- company: "Vanderbilt University"
+  role: "Undergraduate Research Assistant, ML & Civil Engineering"
+  location: "Nashville, TN"
+  dates: "Dec 2023 – May 2025"
+  summary: "Forecasting baselines and Monte Carlo power-grid reliability simulation."
+  points:
+    - "Built a forecasting baseline on 100K+ observations, improving accuracy by 19% over the lab's prior approach and cutting training runtime by 30%."
+    - "Scaled Monte Carlo simulation pipelines for power-grid reliability from 118 to 1,000+ entities, producing risk distributions to characterize cascading-failure behavior and quantify tail risk under parameter uncertainty."
+
+- company: "The Nature Conservancy of Hawaii"
+  role: "Undergraduate Machine Learning Researcher"
+  location: "Nashville, TN"
+  dates: "May – Aug 2024"
+  summary: "Ingestion, dimensional modeling and geospatial clustering across 10+ datasets."
+  points:
+    - "Led an ML initiative through Vanderbilt across 10+ heterogeneous datasets, applying unsupervised learning and geospatial clustering that improved model performance by 18% and surfaced structure researchers used to prioritize field interventions."
+    - "Built Python ingestion, dimensional data modeling and feature-engineering pipelines consolidating environmental sources into a reproducible dataset, eliminating manual stitching."
+
+- company: "Gamerly"
+  role: "Front End Engineer"
+  location: "New York, NY"
+  dates: "Jun 2023 – Aug 2024"
+  summary: "React + Flask interfaces for an AI-driven product."
+  points:
+    - "Shipped React + Flask interfaces for an AI-driven product, reducing task completion time by 25% on the launch-window target metric; built a reusable component library and an async data-fetching layer surfacing model outputs in real time."

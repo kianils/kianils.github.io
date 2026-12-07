@@ -1,15 +1,16 @@
 ---
 title: "Generative Design of an Electric Skateboard Truck Hanger"
-layout: single
-classes: wide
-excerpt: "Fusion 360 generative design workflow for a Paris V2 electric longboard hanger with integrated motor mount, five loads, and AlSi10Mg optimization."
+summary: "Generative-design study for an electric longboard hanger with an integrated motor mount, five load cases and a 2.0 safety factor."
+category: "Generative design · FEA"
+order: 5
+image: /assets/img/generative-design/generated.png
 ---
 
 ## Project Overview
 
 In this project, I used **Fusion 360 Generative Design** to redesign a **Paris V2 truck hanger** for my electric longboard. I wanted to **combine** the hanger and motor mount into one lighter part while still meeting a minimum **safety factor of 2.0**.
 
-The setup uses a **Flipsky 6374** belt-drive system (36T wheel pulley, 18T motor pulley). I planned to print and test the final part, but I was **unable to print the design** in time, so I am submitting this as a **partial-credit generative design result**.
+The setup uses a **Flipsky 6374** belt-drive system (36T wheel pulley, 18T motor pulley). The part has not been printed or load-tested yet; this page documents the generative design study and the resulting geometry.
 
 - Original generated design [https://a360.co/4eThAmj](https://a360.co/4eThAmj)
 - Second version model [https://a360.co/4vUDfRc](https://a360.co/4vUDfRc)
@@ -44,7 +45,7 @@ For comparison, I also generated a 17-4 PH stainless result (3.332 kg, safety fa
 
 ## Load Cases
 
-A total of **5 structural loads** were applied. This satisfies the assignment minimum and captures the key real-use loading cases.
+A total of **5 structural loads** were applied. Together they capture the key real-use loading cases.
 
 | # | Load Name | Magnitude | Direction | Target Face(s) | Physical Justification |
 |---|---|---|---|---|---|
@@ -108,11 +109,11 @@ Generative design was really useful for cutting mass while still meeting the saf
 
 **Original generated design**
 
-![Original generated design]({{ '/assets/img/generative-design/generative-design-generated/Screenshot%202026-05-01%20at%202.04.16%E2%80%AFPM.png' | relative_url }})
+![Original generated design]({{ '/assets/img/generative-design/generated.png' | relative_url }})
 
 **Second version**
 
-![Second version model]({{ '/assets/img/generative-design/second-version-load/Screenshot%202026-05-01%20at%202.02.56%E2%80%AFPM.png' | relative_url }})
+![Second version model]({{ '/assets/img/generative-design/load-case.png' | relative_url }})
 
 ---
 

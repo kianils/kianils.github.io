@@ -1,10 +1,9 @@
 ---
 title: "Pinch Flow Fractionation Device (μFluidic Device)"
-layout: single
-classes: wide
-excerpt: "Resin-printed microfluidic mold for particle separation by size using pinch flow fractionation; CHBE 4200."
-header:
-  teaser: /assets/img/fluids/teaser.jpg
+summary: "Resin-printed mold for a pinch-flow-fractionation device that separates particles by size, cast in PDMS."
+category: "Microfluidics · Resin"
+order: 4
+image: /assets/img/fluids/pinch-flow-device.jpg
 ---
 
 ## Introduction

@@ -1,0 +1,11 @@
+---
+layout: default
+---
+<article class="wrap page">
+  <header class="page__head">
+    {% if page.eyebrow %}<p class="eyebrow">{{ page.eyebrow }}</p>{% endif %}
+    <h1 class="page__title">{{ page.heading | default: page.title }}</h1>
+    {% if page.lede %}<p class="lede">{{ page.lede }}</p>{% endif %}
+  </header>
+  {{ content }}
+</article>

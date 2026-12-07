@@ -1,0 +1,36 @@
+---
+layout: default
+---
+{% assign siblings = site[page.collection] | sort: "order" %}
+{% for doc in siblings %}{% if doc.url == page.url %}{% assign idx = forloop.index0 %}{% endif %}{% endfor %}
+{% assign next_idx = idx | plus: 1 %}
+{% if next_idx >= siblings.size %}{% assign next_idx = 0 %}{% endif %}
+{% assign next = siblings[next_idx] %}
+{% if page.collection == "portfolio" %}{% assign index_url = "/portfolio/" %}{% assign index_label = "Fabrication" %}{% else %}{% assign index_url = "/projects/" %}{% assign index_label = "Work" %}{% endif %}
+
+<article class="wrap project">
+  <header class="project__head">
+    <a class="back mono" href="{{ index_url | relative_url }}">← {{ index_label }}</a>
+    <p class="eyebrow">{{ page.category | default: page.kind }}</p>
+    <h1 class="project__title">{{ page.title }}</h1>
+    {% if page.summary %}<p class="lede">{{ page.summary }}</p>{% endif %}
+    {% if page.stack or page.repo %}
+    <div class="project__meta">
+      {% if page.stack %}<ul class="tags" aria-label="Stack">{% for s in page.stack %}<li>{{ s }}</li>{% endfor %}</ul>{% endif %}
+      {% if page.repo %}<a class="button button--ghost button--small" href="{{ page.repo }}" target="_blank" rel="noopener">View code ↗</a>{% endif %}
+    </div>
+    {% endif %}
+  </header>
+  {% if page.image %}
+  <figure class="project__cover"><img src="{{ page.image | relative_url }}" alt="{{ page.title }}"></figure>
+  {% endif %}
+  <div class="prose">
+    {{ content }}
+  </div>
+  {% if next and next.url != page.url %}
+  <a class="next" href="{{ next.url | relative_url }}">
+    <span class="mono">Next</span>
+    <span class="next__title">{{ next.title }} →</span>
+  </a>
+  {% endif %}
+</article>

@@ -1,0 +1,27 @@
+---
+title: "Work"
+heading: "Data & software projects"
+eyebrow: "Work"
+lede: "Pipelines, warehouses and data products, plus a few ML and full-stack projects. Each page covers the problem, the design decisions and the stack."
+permalink: /projects/
+redirect_from: /cs-projects/
+---
+{% assign work = site.projects | sort: "order" %}
+<ol class="grid grid--work">
+  {% for p in work %}
+  <li>
+    <article class="card card--work">
+      <div class="card__body">
+        <p class="card__kicker mono"><span>{{ forloop.index | prepend: '0' | slice: -2, 2 }}</span>{{ p.category }}</p>
+        <h2 class="card__title"><a href="{{ p.url | relative_url }}">{{ p.title }}</a></h2>
+        <p class="card__summary">{{ p.summary }}</p>
+        {% if p.stack %}<ul class="tags" aria-label="Stack">{% for s in p.stack limit: 5 %}<li>{{ s }}</li>{% endfor %}</ul>{% endif %}
+        <p class="card__links">
+          <a href="{{ p.url | relative_url }}">Case study <span aria-hidden="true">→</span></a>
+          {% if p.repo %}<a href="{{ p.repo }}" target="_blank" rel="noopener">Code <span aria-hidden="true">↗</span></a>{% endif %}
+        </p>
+      </div>
+    </article>
+  </li>
+  {% endfor %}
+</ol>

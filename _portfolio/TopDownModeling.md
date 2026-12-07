@@ -1,29 +1,28 @@
 ---
 title: "Top-Down Modeled Handlebar Phone Mount"
-layout: single
-classes: wide
-excerpt: "Fusion 360 top-down design: handlebar clamps, detent rotation, modular cover, and phone grip; FFF structure plus resin for fine phone-holder features."
-header:
-  teaser: /assets/img/detent/detentviews/detent.jpg
+summary: "Top-down Fusion 360 assembly: handlebar clamp, indexed detent rotation, modular cover and phone grip, split between FFF and resin."
+category: "CAD · FFF + SLA"
+order: 1
+image: /assets/img/detent/phone-render.jpg
 ---
 
 ## Project Overview
 
-This assignment uses **top-down modeling** in **Autodesk Fusion 360** to design a **phone holder** that mounts to a bicycle **handlebar**. The assembly includes a **clamp system**, a **rotating detent** mechanism, a **modular cover** with an access opening, and a **phone grip**.
+This project uses **top-down modeling** in **Autodesk Fusion 360** to design a **phone holder** that mounts to a bicycle **handlebar**. The assembly includes a **clamp system**, a **rotating detent** mechanism, a **modular cover** with an access opening, and a **phone grip**.
 
 ---
 
 ## Top-Down Modeling
 
-This assignment used a **top-down modeling** approach, which allowed me to build the design **around the handlebar**. By setting the handlebar as the **base geometry**, I was able to **iterate** more effectively and keep **accurate alignment** between components, including the **clamp system** and **heat-set inserts**.
+I used a **top-down modeling** approach, which allowed me to build the design **around the handlebar**. By setting the handlebar as the **base geometry**, I was able to **iterate** more effectively and keep **accurate alignment** between components, including the **clamp system** and **heat-set inserts**.
 
 ---
 
 ## Design Process
 
-The design process began with the **clamp mechanism** and making sure it **fit the handlebar**. I then designed a **rotating** interface. I initially explored a **ball-and-socket joint**, but after further consideration and feedback, I moved to a **detent mechanism** based on **class recommendations** and reference to **Solomon’s model**. I refined that design until the detent **worked in CAD and in test prints**.
+The design process began with the **clamp mechanism** and making sure it **fit the handlebar**. I then designed a **rotating** interface. I initially explored a **ball-and-socket joint**, but after further consideration and feedback, I moved to a **detent mechanism** based on design-review feedback and a reference detent model. I refined that design until the detent **worked in CAD and in test prints**.
 
-After that, my professor suggested making the design **more modular** and adding a **cover** with an **access hole** for the **rotation / turning** feature. I implemented those changes and integrated the **phone grip** into the final assembly.
+Design review then pushed the design to be **more modular** and adding a **cover** with an **access hole** for the **rotation / turning** feature. I implemented those changes and integrated the **phone grip** into the final assembly.
 
 ---
 
@@ -34,8 +33,6 @@ I started with a **simplified prototype** to learn the **geometry and motion** o
 **Micro detent (first prototype)** — first detent test before full integration.
 
 ![Micro detent prototype (first print)]({{ '/assets/img/detent/microdetent/microdetent.jpg' | relative_url }})
-
-Micro detent drawing: PDF not uploaded yet.
 
 ---
 
@@ -84,7 +81,7 @@ Use the updated overall assembly model:
 
 ---
 
-## Detent Views (`assets/img/detent/detentviews/`)
+## Detent Views
 
 ### Overall detent assembly view
 
@@ -100,13 +97,7 @@ Use the updated overall assembly model:
 
 ---
 
-## Real-Life Photos on Bike Handlebars
-
-Add your in-use handlebar photos in this section as soon as they are exported into `assets/img/detent/`.
-
-Handlebar in-use photos not uploaded yet.
-
-## GIF, Render, and Extra Figures
+## Video and Render
 
 ### Detent video
 
@@ -118,5 +109,3 @@ Handlebar in-use photos not uploaded yet.
 ### Final render
 
 ![Phone mount final render]({{ '/assets/img/detent/phone-render.jpg' | relative_url }})
-
----

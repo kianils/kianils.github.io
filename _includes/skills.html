@@ -1,0 +1,13 @@
+{% assign groups = "Data engineering|Spark,Airflow,Dagster,dbt,Databricks,Snowflake,BigQuery,Iceberg,AWS S3,Pandas,Pydantic;Languages|Python,SQL,C++,C,Java,R,JavaScript,Rust;ML & analytics|NumPy,scikit-learn,PyTorch,TensorFlow,Tableau,Feature engineering;Databases & cloud|AWS,GCP,Azure,MySQL,MongoDB,Docker,Git,Agile / Scrum;Fabrication|Fusion 360,Generative design,FFF printing,SLA resin,Multi-material,Arduino" | split: ";" %}
+<div class="inventory">
+  {% for g in groups %}
+  {% assign parts = g | split: "|" %}
+  <section class="inventory__bag">
+    <h3 class="inventory__label">{{ parts[0] }}</h3>
+    <ul class="inventory__slots">
+      {% assign items = parts[1] | split: "," %}
+      {% for item in items %}<li>{{ item }}</li>{% endfor %}
+    </ul>
+  </section>
+  {% endfor %}
+</div>

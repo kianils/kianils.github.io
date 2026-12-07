@@ -1,0 +1,71 @@
+---
+layout: default
+title: "Data Engineer"
+body_class: home
+---
+{% assign work = site.projects | sort: "order" %}
+{% assign fab = site.portfolio | sort: "order" %}
+
+<section class="hero">
+  <div class="scene" aria-hidden="true">{% include pixel/scene.svg %}</div>
+  <div class="wrap hero__inner">
+    <div class="dialog">
+      <span class="dialog__name">Lyla Kiani</span>
+      <p class="eyebrow">Data Engineer at IBM · Brooklyn, NY</p>
+      <h1 class="display">Reliable pipelines, <em>well-modeled</em> data.</h1>
+      <p class="lede">I build and modernize data infrastructure at IBM, currently re-engineering pipelines for a 3M+ member healthcare company. I graduated from Vanderbilt in 2026 with a B.S. in Computer Science and minors in Data Science and Digital Fabrication, so I'm as at home in Spark and Airflow as I am at a 3D printer.</p>
+      <p class="actions">
+        <a class="button" href="#work">Selected work</a>
+        <a class="button button--ghost" href="{{ site.author.resume | relative_url }}" target="_blank" rel="noopener">Résumé</a>
+        <a class="text-link" href="https://github.com/{{ site.author.github }}" target="_blank" rel="noopener">GitHub ↗</a>
+        <a class="text-link" href="https://www.linkedin.com/in/{{ site.author.linkedin }}/" target="_blank" rel="noopener">LinkedIn ↗</a>
+      </p>
+      <span class="dialog__next" aria-hidden="true"></span>
+    </div>
+    <aside class="player" aria-label="Quick facts">
+      <div class="player__portrait"><img class="avatar" src="{{ site.author.avatar | relative_url }}" alt="Portrait of Lyla Kiani" width="160" height="160"></div>
+      <dl class="facts">
+        <div><dt>Now</dt><dd>IBM · Hybrid Cloud &amp; Data Services</dd></div>
+        <div><dt>Before</dt><dd>Apple · Data Engineering Intern</dd></div>
+        <div><dt>Education</dt><dd>Vanderbilt · B.S. CS, 2026</dd></div>
+        <div><dt>Home</dt><dd>Brooklyn, NY</dd></div>
+      </dl>
+    </aside>
+  </div>
+</section>
+
+<section class="section wrap" id="work">
+  {% include section_head.html icon="work" title="Selected work" tag="the workbench" more_url="/projects/" more_label="All projects" %}
+  {% include carousel.html items=work variant="work" label="Selected data and software projects" %}
+</section>
+
+<section class="section wrap" id="experience">
+  {% include section_head.html icon="journal" title="Experience" tag="quest log" more_url="/about/#experience" more_label="Full background" %}
+  <ol class="timeline journal">
+    {% for job in site.data.experience %}
+    <li class="timeline__row">
+      <span class="timeline__dates">{{ job.dates }}</span>
+      <div>
+        <h3 class="timeline__role">{{ job.company }} <span>{{ job.role }}</span></h3>
+        <p class="timeline__summary">{{ job.summary }}</p>
+      </div>
+    </li>
+    {% endfor %}
+  </ol>
+</section>
+
+<section class="section wrap" id="fabrication">
+  {% include section_head.html icon="fab" title="Digital fabrication" tag="the workshop" more_url="/portfolio/" more_label="All builds" %}
+  <p class="section__intro">My minor in Digital Fabrication: CAD, FFF and resin printing, microfluidics and generative design. The same habits carry over to data work: measure, iterate, and design for the failure case.</p>
+  {% include carousel.html items=fab variant="fab" label="Digital fabrication projects" %}
+</section>
+
+<section class="section wrap" id="community">
+  {% include section_head.html icon="heart" title="Community" tag="town board" %}
+  {% include community.html %}
+</section>
+
+<section class="section wrap" id="toolkit">
+  {% include section_head.html icon="chest" title="Toolkit" tag="inventory" %}
+  {% include skills.html %}
+</section>

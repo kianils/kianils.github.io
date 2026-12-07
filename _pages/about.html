@@ -1,0 +1,60 @@
+---
+title: "About"
+heading: "About"
+eyebrow: "Background"
+permalink: /about/
+---
+<div class="about">
+  <div class="about__intro">
+    <img class="avatar avatar--lg" src="{{ site.author.avatar | relative_url }}" alt="Portrait of Lyla Kiani" width="200" height="200">
+    <div class="prose">
+      <p class="lede">I'm a data engineer at IBM in New York, working in Hybrid Cloud &amp; Data Services. I care about pipelines that are boring in the best way: idempotent, observable, and modeled so the next person can trust the numbers.</p>
+      <p>I'm from Brooklyn and graduated from Vanderbilt University in May 2026 with a B.S. in Computer Science and minors in Data Science and Digital Fabrication. Before IBM I built production ETL at Apple, ran ML research on power-grid reliability and environmental data, and shipped front-end work for an AI product.</p>
+      <p>The fabrication side of my background is a big part of how I work. Designing a part for a printer is a lot like designing a pipeline: you plan for tolerances, test small, and assume something will fail. Outside of work, I bring that to a local school, where I teach computer science and help run their 3D printing classrooms.</p>
+      <p class="actions">
+        <a class="button" href="{{ site.author.resume | relative_url }}" target="_blank" rel="noopener">Download résumé</a>
+        <a class="button button--ghost" href="mailto:{{ site.author.email }}">Email me</a>
+      </p>
+    </div>
+  </div>
+
+  <section class="section" id="experience">
+    {% include section_head.html icon="journal" title="Experience" tag="quest log" %}
+    <ol class="timeline timeline--full journal">
+      {% for job in site.data.experience %}
+      <li class="timeline__row">
+        <span class="timeline__dates">{{ job.dates }}<br><span class="timeline__loc">{{ job.location }}</span></span>
+        <div>
+          <h3 class="timeline__role">{{ job.company }} <span>{{ job.role }}</span></h3>
+          <ul class="timeline__points">
+            {% for pt in job.points %}<li>{{ pt }}</li>{% endfor %}
+          </ul>
+        </div>
+      </li>
+      {% endfor %}
+    </ol>
+  </section>
+
+  <section class="section" id="education">
+    {% include section_head.html icon="note" title="Education" tag="school days" %}
+    <ol class="timeline journal">
+      <li class="timeline__row">
+        <span class="timeline__dates">Graduated May 2026</span>
+        <div>
+          <h3 class="timeline__role">Vanderbilt University <span>B.S. Computer Science · Minors in Data Science &amp; Digital Fabrication</span></h3>
+          <p class="timeline__summary">Coursework: Machine Learning, Deep Learning, Data-Centric AI, Probability &amp; Statistics, Algorithms, Data Structures, Database Management Systems. Posse Foundation Full-Tuition Leadership Scholar.</p>
+        </div>
+      </li>
+    </ol>
+  </section>
+
+  <section class="section" id="community">
+    {% include section_head.html icon="heart" title="Community" tag="town board" %}
+    {% include community.html %}
+  </section>
+
+  <section class="section" id="toolkit">
+    {% include section_head.html icon="chest" title="Toolkit" tag="inventory" %}
+    {% include skills.html %}
+  </section>
+</div>

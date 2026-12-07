@@ -1,0 +1,8 @@
+<header class="section__head">
+  <h2 class="sign">
+    <span class="sign__icon">{% include pixel/icon-{{ include.icon }}.svg %}</span>
+    <span>{{ include.title }}</span>
+  </h2>
+  {% if include.tag %}<span class="section__tag">{{ include.tag }}</span>{% endif %}
+  {% if include.more_url %}<a class="section__more" href="{{ include.more_url | relative_url }}">{{ include.more_label }} →</a>{% endif %}
+</header>

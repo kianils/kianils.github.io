@@ -1,10 +1,9 @@
 ---
 title: "Multi-Material Plier Print"
-layout: single
-classes: wide
-excerpt: "Multi-material 3D-printed functional pliers with dovetail join and TPU buffer."
-header:
-  teaser: /assets/img/pliers/final.jpg
+summary: "Functional pliers printed in PLA/PETG with a print-in-place TPU buffer, iterated to handle deformation under load."
+category: "Multi-material printing"
+order: 3
+image: /assets/img/pliers/final.jpg
 ---
 
 ## Project Overview
@@ -15,7 +14,7 @@ This project explores multi-material 3D printing for functional pliers. The plie
 
 Print-in-place has been used in many other applications. [InstaGrasp](https://arxiv.org/abs/2305.17029) is an entirely 3D-printed adaptive robotic gripper using PLA and TPU, with printed tendons, flexure joints, and finger pads—assembly in under 10 minutes. [Printegrated Circuits](https://arxiv.org/html/2509.08459v1) embed PCBs into 3D prints and create electrical connections through the printing process. [4D-printed deployable stents](https://www.nature.com/articles/s43246-021-00165-8) use print-in-place reconfigurable structures that change shape when activated. These examples show that print-in-place is valuable wherever integrated, low-assembly functional objects are needed.
 
-**What I learned from this assignment:** (1) **Material must drive iteration.** Early on I did not account for TPU in the design. The buffer needs to flex; rigid geometry and rigid assumptions led to failure. Iterating with material behavior in mind—how TPU deforms, where stress concentrates—fixed the design. (2) **Diagnose at the source, one issue at a time.** When the buffer was too stiff, I could have tweaked several things at once. Instead I traced it to base layers in the slicer, fixed that, then addressed fillets, then angles. Fixing one root cause before moving on kept the process clear and avoidable mistakes to a minimum.
+**What I learned:** (1) **Material must drive iteration.** Early on I did not account for TPU in the design. The buffer needs to flex; rigid geometry and rigid assumptions led to failure. Iterating with material behavior in mind—how TPU deforms, where stress concentrates—fixed the design. (2) **Diagnose at the source, one issue at a time.** When the buffer was too stiff, I could have tweaked several things at once. Instead I traced it to base layers in the slicer, fixed that, then addressed fillets, then angles. Fixing one root cause before moving on kept the process clear and avoidable mistakes to a minimum.
 
 ---
 

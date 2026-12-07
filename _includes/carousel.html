@@ -1,0 +1,44 @@
+{% comment %}
+  Horizontal snap carousel.
+  include.items   – array of collection documents (already sorted)
+  include.variant – "work" (text cards) or "fab" (image cards)
+  include.label   – accessible name
+{% endcomment %}
+<div class="carousel carousel--{{ include.variant }}" data-carousel aria-roledescription="carousel" aria-label="{{ include.label }}">
+  <div class="carousel__controls">
+    <span class="carousel__count mono" data-count aria-live="polite">01 / {{ include.items.size | prepend: '0' | slice: -2, 2 }}</span>
+    <button class="carousel__btn" type="button" data-prev aria-label="Previous">
+      <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M12.5 4.5 7 10l5.5 5.5" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>
+    </button>
+    <button class="carousel__btn" type="button" data-next aria-label="Next">
+      <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M7.5 4.5 13 10l-5.5 5.5" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>
+    </button>
+  </div>
+  <ol class="carousel__track" data-track tabindex="0">
+    {% for p in include.items %}
+    <li class="carousel__slide" data-slide aria-label="{{ forloop.index }} of {{ forloop.length }}">
+      <article class="card card--{{ include.variant }}">
+        {% if include.variant == "fab" and p.image %}
+        <a class="card__media" href="{{ p.url | relative_url }}" tabindex="-1" aria-hidden="true">
+          <img src="{{ p.image | relative_url }}" alt="" loading="lazy" decoding="async">
+        </a>
+        {% endif %}
+        <div class="card__body">
+          <p class="card__kicker mono"><span>{{ forloop.index | prepend: '0' | slice: -2, 2 }}</span>{{ p.category }}</p>
+          <h3 class="card__title"><a href="{{ p.url | relative_url }}">{{ p.title }}</a></h3>
+          <p class="card__summary">{{ p.summary }}</p>
+          {% if p.stack %}
+          <ul class="tags" aria-label="Stack">
+            {% for s in p.stack limit: 5 %}<li>{{ s }}</li>{% endfor %}
+          </ul>
+          {% endif %}
+          <p class="card__links">
+            <a href="{{ p.url | relative_url }}">{% if include.variant == "fab" %}View build{% else %}Case study{% endif %} <span aria-hidden="true">→</span></a>
+            {% if p.repo %}<a href="{{ p.repo }}" target="_blank" rel="noopener">Code <span aria-hidden="true">↗</span></a>{% endif %}
+          </p>
+        </div>
+      </article>
+    </li>
+    {% endfor %}
+  </ol>
+</div>

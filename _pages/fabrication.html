@@ -1,0 +1,24 @@
+---
+title: "Fabrication"
+heading: "Digital fabrication"
+eyebrow: "Builds"
+lede: "Projects from my Digital Fabrication minor at Vanderbilt: parametric CAD, FFF and resin printing, multi-material prints, microfluidics and generative design."
+permalink: /portfolio/
+---
+{% assign fab = site.portfolio | sort: "order" %}
+<ol class="grid grid--fab">
+  {% for p in fab %}
+  <li>
+    <article class="card card--fab">
+      <a class="card__media" href="{{ p.url | relative_url }}" tabindex="-1" aria-hidden="true">
+        <img src="{{ p.image | relative_url }}" alt="" loading="lazy" decoding="async">
+      </a>
+      <div class="card__body">
+        <p class="card__kicker mono"><span>{{ forloop.index | prepend: '0' | slice: -2, 2 }}</span>{{ p.category }}</p>
+        <h2 class="card__title"><a href="{{ p.url | relative_url }}">{{ p.title }}</a></h2>
+        <p class="card__summary">{{ p.summary }}</p>
+      </div>
+    </article>
+  </li>
+  {% endfor %}
+</ol>
